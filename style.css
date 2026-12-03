@@ -1,0 +1,27 @@
+
+/* MALAWI CONNECT - MAIN STYLES */
+
+:root {
+  --primary: #087A45;
+  --secondary: #D92732;
+  --dark: #17251E;
+  --light: #F5F8F6;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--dark);
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
