@@ -1,73 +1,89 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<wonderful  charset="UTF-8">
-<mzilahowa  name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Malawi Connect</title>
+  <wonderful  charset="UTF-8">
+  <mzilahowa  name="viewport" content="width=device-width, initial-scale=1.0">
+  <Jasperfreeman21 name="description" content="Malawi Connect - Connect, Share and Grow.">
+  <title>Malawi Connect</title>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <link rel="stylesheet" href="css/style.css">
 
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;font-family:Arial,sans-serif;
- background:#f3f5f7;color:#17202a;
-}
-header{
- background:#075c42;color:white;
- padding:18px;text-align:center;
-}
-header h1{margin:0;font-size:27px}
-header p{margin:6px 0 0}
-nav{
- display:flex;overflow-x:auto;background:#fff;
- position:sticky;top:0;z-index:10;
- box-shadow:0 2px 5px #ddd;
-}
-nav button{
- border:0;background:white;padding:15px;
- white-space:nowrap;font-weight:bold;
- color:#075c42;cursor:pointer;
-}
-nav button.active{background:#075c42;color:white}
-.container{max-width:900px;margin:auto;padding:15px}
-.section{display:none}
-.section.active{display:block}
-.card{
- background:white;padding:16px;
- border-radius:12px;margin:12px 0;
- box-shadow:0 2px 7px #00000010;
-}
-input,textarea,select{
- width:100%;padding:12px;margin:7px 0;
- border:1px solid #ccc;border-radius:7px;
- font-size:15px;
-}
-textarea{min-height:85px}
-button.primary{
- background:#08764e;color:white;border:0;
- border-radius:7px;padding:12px 18px;
- cursor:pointer;font-weight:bold;
-}
-button.danger{background:#b52b2b}
-button:disabled{opacity:.5}
-.item img{
- width:100%;max-height:220px;
- object-fit:cover;border-radius:8px;
-}
-.muted{color:#697782;font-size:13px}
-.price{color:#08764e;font-weight:bold;font-size:19px}
-footer{
- text-align:center;padding:25px;
- background:#075c42;color:white;margin-top:30px;
-}
-#message{padding:10px;border-radius:7px}
-.hidden{display:none!important}
-</style>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 
 <body>
+
+  <header>
+    <h1>🇲🇼 Malawi Connect</h1>
+    <p>Connect • Share • Grow</p>
+
+    <button id="menuButton">☰ Menu</button>
+
+    <nav id="mainNavigation">
+      <a href="#home">Home</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#social">Social</a>
+      <a href="#jobs">Jobs</a>
+      <a href="#transport">Transport</a>
+      <a href="#food">Food</a>
+      <a href="#account">Account</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="home">
+      <h2>Welcome to Malawi Connect</h2>
+      <p>Your home for shopping, connecting, jobs and services across Malawi.</p>
+    </section>
+
+    <section id="marketplace">
+      <h2>Marketplace</h2>
+      <p>Buy and sell products across Malawi.</p>
+    </section>
+
+    <section id="social">
+      <h2>Social Community</h2>
+      <p>Connect and share with people.</p>
+    </section>
+
+    <section id="jobs">
+      <h2>Jobs</h2>
+      <p>Find opportunities and advertise jobs.</p>
+    </section>
+
+    <section id="transport">
+      <h2>Kabaza & Taxi</h2>
+      <p>Transport services and bookings.</p>
+    </section>
+
+    <section id="food">
+      <h2>Food Ordering</h2>
+      <p>Discover food and place orders.</p>
+    </section>
+
+    <section id="account">
+      <h2>My Account</h2>
+      <p>Account registration and login will appear here.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Malawi Connect. Connect • Share • Grow.</p>
+  </footer>
+
+  <script src="js/supabase.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/marketplace.js"></script>
+  <script src="js/social.js"></script>
+  <script src="js/jobs.js"></script>
+  <script src="js/transport.js"></script>
+  <script src="js/food.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
 
 <header>
 <h1>🇲🇼 Malawi Connect</h1>
