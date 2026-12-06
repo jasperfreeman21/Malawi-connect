@@ -134,6 +134,82 @@ button {
     display: block;
   }
 
+/* MALAWI CONNECT - SERVICE CARDS */
+
+#services {
+  background: transparent;
+  box-shadow: none;
+  padding: 20px 0;
+}
+
+#services > h2,
+#services > p {
+  text-align: center;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 25px 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+  border-bottom: 4px solid #087A45;
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+}
+
+.service-card h3 {
+  color: #087A45;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+.service-card p {
+  color: #68756E;
+  margin-bottom: 18px;
+}
+
+.service-card a,
+#home a {
+  display: inline-block;
+  background: #087A45;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#home a {
+  background: #ffffff;
+  color: #087A45;
+  margin-top: 20px;
+}
+
+.service-card a:hover,
+#home a:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: 22px;
+  }
+}
+
   #home h2 {
     font-size: 25px;
   }
