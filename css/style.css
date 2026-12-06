@@ -1,5 +1,5 @@
 
-/* MALAWI CONNECT - MAIN STYLES */
+/* MALAWI CONNECT - PROFESSIONAL WEBSITE DESIGN */
 
 :root {
   --primary: #087A45;
@@ -7,6 +7,7 @@
   --dark: #17251E;
   --light: #F5F8F6;
   --white: #FFFFFF;
+  --gray: #68756E;
 }
 
 * {
@@ -15,10 +16,99 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Arial, sans-serif;
   background: var(--light);
   color: var(--dark);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--primary);
+  color: var(--white);
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+header p {
+  margin-bottom: 15px;
+}
+
+#menuButton {
+  background: var(--white);
+  color: var(--primary);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: var(--white);
+  padding: 30px 20px;
+  margin: 20px 0;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+#home {
+  background: linear-gradient(135deg, #087A45, #075C36);
+  color: var(--white);
+  text-align: center;
+  padding: 65px 20px;
+}
+
+#home h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+section h2 {
+  color: var(--primary);
+  margin-bottom: 12px;
+}
+
+footer {
+  background: var(--dark);
+  color: var(--white);
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
 }
 
 button {
@@ -26,78 +116,33 @@ button {
   font-family: inherit;
 }
 
-/* MALAWI CONNECT - SERVICE CARDS */
+@media (max-width: 650px) {
+  header h1 {
+    font-size: 23px;
+  }
 
-#services {
-  background: transparent;
-  box-shadow: none;
-  padding: 20px 0;
-}
+  nav {
+    display: none;
+    flex-direction: column;
+  }
 
-#services > h2,
-#services > p {
-  text-align: center;
-}
+  nav.active {
+    display: flex;
+  }
 
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 25px;
-}
+  nav a {
+    display: block;
+  }
 
-.service-card {
-  background: #ffffff;
-  padding: 25px 18px;
-  border-radius: 14px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
-  border-bottom: 4px solid #087A45;
-  transition: transform 0.2s ease;
-}
+  #home h2 {
+    font-size: 25px;
+  }
 
-.service-card:hover {
-  transform: translateY(-4px);
-}
+  main {
+    padding: 12px;
+  }
 
-.service-card h3 {
-  color: #087A45;
-  margin-bottom: 12px;
-  font-size: 19px;
-}
-
-.service-card p {
-  color: #68756E;
-  margin-bottom: 18px;
-}
-
-.service-card a,
-#home a {
-  display: inline-block;
-  background: #087A45;
-  color: #ffffff;
-  padding: 10px 14px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-#home a {
-  background: #ffffff;
-  color: #087A45;
-  margin-top: 20px;
-}
-
-.service-card a:hover,
-#home a:hover {
-  opacity: 0.85;
-}
-
-@media (max-width: 600px) {
-  .service-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .service-card {
-    padding: 22px;
-  }
+  section {
+    padding: 22px 16px;
+  }
 }
